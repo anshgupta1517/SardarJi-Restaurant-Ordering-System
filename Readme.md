@@ -16,19 +16,19 @@ A modern **Full Stack Restaurant Ordering & Admin Management System** built usin
 
 ## Login Page
 
-*(Add Screenshot Here)*
+![Login](assests/login.png)
 
 ---
 
 ## Dashboard
 
-*(Add Screenshot Here)*
+![Dashboard](assests/dashboard.png)
 
 ---
 
 ## Menu Management
 
-*(Add Screenshot Here)*
+![Menu](assests/menu.png)
 
 ---
 
